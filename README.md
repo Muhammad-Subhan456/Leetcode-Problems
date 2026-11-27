@@ -9,6 +9,7 @@
 | [0046-permutations](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/0056-merge-intervals) |
@@ -1063,6 +1064,7 @@
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/0090-subsets-ii) |
@@ -1396,4 +1398,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0307-range-sum-query-mutable](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/0307-range-sum-query-mutable/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
