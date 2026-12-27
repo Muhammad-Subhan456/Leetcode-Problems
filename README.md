@@ -293,6 +293,7 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3894-traffic-signal-color/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -689,6 +690,7 @@
 | [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3894-traffic-signal-color/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -763,6 +765,7 @@
 | [3838-weighted-word-mapping](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3894-traffic-signal-color/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
