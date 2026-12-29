@@ -218,6 +218,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1023,6 +1024,7 @@
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Muhammad-Subhan456/Leetcode-Problems/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
